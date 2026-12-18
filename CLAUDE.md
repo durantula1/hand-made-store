@@ -7,6 +7,7 @@ Next.js 16 тук има breaking changes спрямо познатото: пр�
 ## Команди (pnpm)
 - `pnpm dev` (localhost:3000), `pnpm lint`, `pnpm build`
 - Проверка, че нищо не е счупено: `pnpm exec tsc --noEmit` и `pnpm build`
+- Как се пуска/проверя: `.claude/skills/verify/SKILL.md`; `scripts/check.sh` (tsc+lint) върти Stop hook-ът
 
 ## Конвенции
 - Марката във видимия UI е „Lunéa“ (с é); в идентификатори, ключове и пакети е `lunea`.
